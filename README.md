@@ -9,12 +9,12 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [技術書典21で『Java 10+a年振り返り（下巻）』を頒布しました](https://kouno-log.hkono.workers.dev/news/techbookfest21-java18-27/) — kouno.log · 2026-11-24
 - [武蔵野線.devで「共感」と「越境」を設計した話](https://hk-it.hatenablog.com/entry/2026/09/24/230139) — Hatena · 2026-09-24
 - [「Java GC」を公開しました](https://kouno-log.hkono.workers.dev/news/java-gc/) — kouno.log · 2026-09-23
 - [コミュニティのマスコットにDiscordの週報を書かせている話](https://note.com/hk_it7/n/n49940a79e087) — note · 2026-09-16
 - [東葛.devの2026年秋は3イベント。「身内に閉じない」と「身内に届け続ける」の2軸で考えたこと](https://hk-it.hatenablog.com/entry/2026/09/16/164112) — Hatena · 2026-09-16
 - [TechTAMA 2026 Conference でキーノートを話します](https://kouno-log.hkono.workers.dev/news/techtama-2026-conference/) — kouno.log · 2026-09-02
-- [武蔵野線.devまで乗り換え一回で参加できるルート一覧！（ネタ記事）](https://note.com/hk_it7/n/n622d8f3275c1) — note · 2026-08-30
 
 <!-- BLOG-POST-LIST:END -->
 
