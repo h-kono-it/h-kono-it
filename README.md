@@ -9,10 +9,10 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [小さなコミュニティのMVVは、主催者の軸を外に出すためにある](https://qiita.com/hk_it7/items/01aa6cf9738238e31b59) — Qiita · 2026-12-06
 - [インセプションデッキで、その時点の判断を残す：地域コミュニティ版の10の答え](https://qiita.com/hk_it7/items/b3ca11c2aec3228745aa) — Qiita · 2026-12-05
 - [続けるために、やらないことを先に決める：スポンサー・軽食・ノベルティなし](https://qiita.com/hk_it7/items/e9bd7c89dc50832dc6d3) — Qiita · 2026-12-04
 - [初回は小さくていい：参加者5人から始めた東葛.dev](https://qiita.com/hk_it7/items/43ec3cbc3b000fc25166) — Qiita · 2026-12-03
-- [仲間が見つかる前に、器を作っておく：connpassを先に作った立ち上げ方](https://qiita.com/hk_it7/items/55495ae67da683e57085) — Qiita · 2026-12-02
 - [押すのが苦手な人の「気合いスイッチ」](https://note.com/hk_it7/n/n02ad2487435f) — note · 2026-11-30
 - [技術書典21で『Java 10+a年振り返り（下巻）』を頒布しました](https://kouno-log.hkono.workers.dev/news/techbookfest21-java18-27/) — kouno.log · 2026-11-24
 
