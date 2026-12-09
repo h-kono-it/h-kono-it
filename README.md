@@ -9,11 +9,11 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [全員が話すパートは、その人の興味関心を知るためにやる：「最近学んだこと」の共有](https://qiita.com/hk_it7/items/d17eb5c912e1f31ea7ee) — Qiita · 2026-12-08
 - [技術書典の宣伝動画をClaude Codeに作らせるスキルを作った](https://kouno-log.hkono.workers.dev/memos/book-video-skills/) — kouno.log · 2026-12-08
 - [交流会の3時間を、まるごと会話に使う：東葛.devのタイムテーブル](https://qiita.com/hk_it7/items/bdf9f60ca926b9d691c5) — Qiita · 2026-12-07
 - [小さなコミュニティのMVVは、主催者の軸を外に出すためにある](https://qiita.com/hk_it7/items/01aa6cf9738238e31b59) — Qiita · 2026-12-06
 - [インセプションデッキで、その時点の判断を残す：地域コミュニティ版の10の答え](https://qiita.com/hk_it7/items/b3ca11c2aec3228745aa) — Qiita · 2026-12-05
-- [続けるために、やらないことを先に決める：スポンサー・軽食・ノベルティなし](https://qiita.com/hk_it7/items/e9bd7c89dc50832dc6d3) — Qiita · 2026-12-04
 - [押すのが苦手な人の「気合いスイッチ」](https://note.com/hk_it7/n/n02ad2487435f) — note · 2026-11-30
 
 <!-- BLOG-POST-LIST:END -->
