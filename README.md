@@ -9,11 +9,11 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [毎回決めることは、ルールにして決めなくする：定員は会場の2/3](https://qiita.com/hk_it7/items/66d64cdb5058c16ec618) — Qiita · 2026-12-11
 - [交流会の共同メモは、流れながら残るツールを選ぶ：Cosenseを使う理由](https://qiita.com/hk_it7/items/1c4ea60f17ea853f89dd) — Qiita · 2026-12-10
 - [LTは聞いて終わりにしない：3枠に1時間とる感想戦](https://qiita.com/hk_it7/items/354bc915a5d1675f0583) — Qiita · 2026-12-09
 - [全員が話すパートは、その人の興味関心を知るためにやる：「最近学んだこと」の共有](https://qiita.com/hk_it7/items/d17eb5c912e1f31ea7ee) — Qiita · 2026-12-08
 - [技術書典の宣伝動画をClaude Codeに作らせるスキルを作った](https://kouno-log.hkono.workers.dev/memos/book-video-skills/) — kouno.log · 2026-12-08
-- [交流会の3時間を、まるごと会話に使う：東葛.devのタイムテーブル](https://qiita.com/hk_it7/items/bdf9f60ca926b9d691c5) — Qiita · 2026-12-07
 - [押すのが苦手な人の「気合いスイッチ」](https://note.com/hk_it7/n/n02ad2487435f) — note · 2026-11-30
 
 <!-- BLOG-POST-LIST:END -->
