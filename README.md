@@ -9,12 +9,12 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [地域コミュニティってなんだっけ？ ── TechTAMA 2026 Conference キーノートのエッセンシャル版](https://note.com/hk_it7/n/nc9de6cfab172) — note · 2026-12-14
+- [届いていない人は「来られない理由」で探す：平日夜と野田開催](https://qiita.com/hk_it7/items/4e600e5085d111572ca5) — Qiita · 2026-12-13
 - [コミュニティの参加しにくさを分解する：初学者歓迎と初参加枠](https://qiita.com/hk_it7/items/e92afc102715c71b0ef5) — Qiita · 2026-12-12
 - [毎回決めることは、ルールにして決めなくする：定員は会場の2/3](https://qiita.com/hk_it7/items/66d64cdb5058c16ec618) — Qiita · 2026-12-11
 - [交流会の共同メモは、流れながら残るツールを選ぶ：Cosenseを使う理由](https://qiita.com/hk_it7/items/1c4ea60f17ea853f89dd) — Qiita · 2026-12-10
-- [LTは聞いて終わりにしない：3枠に1時間とる感想戦](https://qiita.com/hk_it7/items/354bc915a5d1675f0583) — Qiita · 2026-12-09
 - [技術書典の宣伝動画をClaude Codeに作らせるスキルを作った](https://kouno-log.hkono.workers.dev/memos/book-video-skills/) — kouno.log · 2026-12-08
-- [押すのが苦手な人の「気合いスイッチ」](https://note.com/hk_it7/n/n02ad2487435f) — note · 2026-11-30
 
 <!-- BLOG-POST-LIST:END -->
 
