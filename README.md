@@ -9,12 +9,12 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [地域コミュニティのDiscordはイベントのない日のためにある：東葛.devのDiscord運営](https://qiita.com/hk_it7/items/7219d70d0a307a936d5a) — Qiita · 2026-12-16
 - [ほかの地域と組むなら共通点と違いを両方設計する：武蔵野線.devのOST](https://qiita.com/hk_it7/items/c693057f15d5a824203f) — Qiita · 2026-12-15
 - [何者かになる前にキャリア登壇をどう聞くか](https://note.com/hk_it7/n/nbc0bf7e05104) — note · 2026-12-15
 - [共催はお互いの事情が噛み合う点から始める：JAWS-UG千葉支部とのコラボ](https://qiita.com/hk_it7/items/a1623dcacb4b4ea0eb0f) — Qiita · 2026-12-14
 - [地域コミュニティってなんだっけ？ ── TechTAMA 2026 Conference キーノートのエッセンシャル版](https://note.com/hk_it7/n/nc9de6cfab172) — note · 2026-12-14
 - [届いていない人は「来られない理由」で探す：平日夜と野田開催](https://qiita.com/hk_it7/items/4e600e5085d111572ca5) — Qiita · 2026-12-13
-- [コミュニティの参加しにくさを分解する：初学者歓迎と初参加枠](https://qiita.com/hk_it7/items/e92afc102715c71b0ef5) — Qiita · 2026-12-12
 
 <!-- BLOG-POST-LIST:END -->
 
