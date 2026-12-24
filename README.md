@@ -9,10 +9,10 @@ Java / Kotlin / Ruby / TypeScript / Node.js / AWS
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [AIが知識を担うほど、地域コミュニティは顔の見える関係を担う：AI時代の東葛.dev](https://qiita.com/hk_it7/items/42953952c99b50ed268f) — Qiita · 2026-12-23
 - [交流会以外のイベントは、失敗してもいい大きさで試す：もくもく会・年忘れ交流会・書籍交換会](https://qiita.com/hk_it7/items/3b4e0d7089a3fadf39bf) — Qiita · 2026-12-22
 - [地域コミュニティは、もっと小さなコミュニティの苗床になる：東葛.devから生まれた派生コミュニティ](https://qiita.com/hk_it7/items/8ea78904428c893cfc35) — Qiita · 2026-12-21
 - [共同運営は、役割を決めずに方針だけそろえる：東葛.devの2人の主催](https://qiita.com/hk_it7/items/50398e6bfbaf614cc56f) — Qiita · 2026-12-20
-- [メンバーの企画は、勝手にやれる体制と後押しで育てる：技術合同誌『Saurce』の作り方](https://qiita.com/hk_it7/items/ed9c6e61bc5e56af3971) — Qiita · 2026-12-19
 - [何者かになる前にキャリア登壇をどう聞くか](https://note.com/hk_it7/n/nbc0bf7e05104) — note · 2026-12-15
 - [地域コミュニティってなんだっけ？ ── TechTAMA 2026 Conference キーノートのエッセンシャル版](https://note.com/hk_it7/n/nc9de6cfab172) — note · 2026-12-14
 
